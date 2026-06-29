@@ -11,7 +11,7 @@ import axios from 'axios';
 // Create an Axios instance with our backend URL as the base
 // Any call like api.get('/properties') will hit http://localhost:5000/api/properties
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:5000/api',
   headers: { 'Content-Type': 'application/json' }
 });
 
